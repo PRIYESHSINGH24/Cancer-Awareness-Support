@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cancer Awareness & Support - A compassionate platform providing resources, support, and hope to those affected by cancer.">
+    <meta name="keywords" content="cancer awareness, cancer support, health resources, community">
+    <meta name="author" content="Cancer Support Team">
+    <title>Cancer Awareness & Support</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo" role="banner">🎗️ Cancer Awareness & Support</div>
+            <ul class="nav-links" role="navigation">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#quotes" class="nav-link">Inspiration</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Banner -->
+    <section id="home" class="hero" aria-label="Hero section">
+        <div class="hero-content">
+            <h1>Together We Heal</h1>
+            <p>Supporting those affected by cancer with information, resources, and community. Join thousands finding hope and strength through our platform.</p>
+            <a href="#contact" class="cta-button" role="button">Get in Touch</a>
+        </div>
+        <div class="hero-banner">
+            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&q=80" alt="Healthcare professionals supporting cancer patients" class="banner-img" loading="lazy">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" aria-label="About our mission">
+        <div class="container">
+            <h2>Our Mission</h2>
+            <p>We believe in empowering patients, survivors, and families with knowledge, support, and hope. Cancer is a journey we don't have to face alone. Our mission is to provide comprehensive resources, foster community support, and create a safe space where experiences can be shared and healing can begin.</p>
+            <div class="stats">
+                <div class="stat-card">
+                    <h3 aria-label="Support available">24/7</h3>
+                    <p>Support Available</p>
+                </div>
+                <div class="stat-card">
+                    <h3 aria-label="Confidentiality assured">100%</h3>
+                    <p>Confidential</p>
+                </div>
+                <div class="stat-card">
+                    <h3 aria-label="Resources are free">Free</h3>
+                    <p>Resources</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daily Inspiration Section -->
+    <section id="quotes" class="quotes-section" aria-label="Daily inspiration quotes">
+        <div class="container">
+            <h2>Daily Inspiration</h2>
+            <div class="quote-container" role="region" aria-live="polite" aria-label="Daily quote">
+                <p id="quote-text" class="quote-text">Loading inspiring quote...</p>
+                <p id="quote-author" class="quote-author">— Author</p>
+            </div>
+            <button id="new-quote-btn" class="quote-button" aria-label="Get another quote">Get Another Quote</button>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="contact-section" aria-label="Contact us form">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <p>Have questions or need support? We're here to listen. Fill out the form and we'll get back to you soon.</p>
+                    <div class="contact-details">
+                        <div class="detail-item">
+                            <span class="icon" aria-hidden="true">📧</span>
+                            <p><strong>Email:</strong> <a href="mailto:support@cancersupport.org">support@cancersupport.org</a></p>
+                        </div>
+                        <div class="detail-item">
+                            <span class="icon" aria-hidden="true">📞</span>
+                            <p><strong>Hotline:</strong> <a href="tel:+18005877768">1-800-SUPPORT (1-800-787-7768)</a></p>
+                        </div>
+                        <div class="detail-item">
+                            <span class="icon" aria-hidden="true">📍</span>
+                            <p><strong>Available:</strong> Monday - Sunday, 8AM - 10PM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form id="contact-form" class="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Full Name <span aria-label="required">*</span></label>
+                        <input 
+                            type="text" 
+                            id="name" 
+                            name="name" 
+                            placeholder="Your full name"
+                            required 
+                            aria-required="true">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address <span aria-label="required">*</span></label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            placeholder="your@email.com"
+                            required 
+                            aria-required="true">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input 
+                            type="text" 
+                            id="subject" 
+                            name="subject" 
+                            placeholder="How can we help?">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message <span aria-label="required">*</span></label>
+                        <textarea 
+                            id="message" 
+                            name="message" 
+                            rows="6" 
+                            placeholder="Please share your message..."
+                            required 
+                            aria-required="true"></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-button">Send Message</button>
+                    <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <p>&copy; 2025 Cancer Awareness & Support. All rights reserved.</p>
+            <p>Dedicated to hope, healing, and community.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
